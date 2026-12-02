@@ -12,17 +12,17 @@
         {
           "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/hf_20261202_055014_39685583-734e-42d3-a599-d277017ea36d.mp4",
           "text": "Makki ki roti,\n*tawa pe.*",
-          "position": "lower"
+          "position": "upper"
         },
         {
           "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/hf_20261202_055014_a8bf1a26-b864-4e2c-9640-96e5f9467a54.mp4",
           "text": "One easy flip.\n*Golden spots.*",
-          "position": "lower"
+          "position": "upper"
         },
         {
           "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/hf_20261202_055012_cdafc558-67a9-44e4-84a1-ddd6278b7337.mp4",
           "text": "Makhan on top,\n*saag on the side.*",
-          "position": "lower"
+          "position": "upper"
         }
       ],
       "end_card": {
@@ -60,7 +60,7 @@
           "body": "Three pieces. Every desi meal covered."
         },
         {
-          "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/hf_20261202_054437_d537a282-8586-48e4-9877-bc549809d8cc.png",
+          "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/hf_20261202_061658_5f099f74-5cbc-4d9f-9520-923b74f3895d.png",
           "layout": "text",
           "number": "01",
           "kicker": "Tawa",
@@ -137,17 +137,17 @@
         {
           "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/hf_20261202_055012_650d7f10-9090-44c3-8694-457596c08e8f.mp4",
           "text": "Anday, pyaaz,\n*hari mirch.*",
-          "position": "lower"
+          "position": "upper"
         },
         {
           "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/hf_20261202_055548_5a598d85-0b58-43d9-93b3-e5d2865e8b77.mp4",
           "text": "Fold it over.\n*Nothing sticks.*",
-          "position": "lower"
+          "position": "upper"
         },
         {
           "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/hf_20261202_055014_13eeeda0-00e2-4142-8510-12653b118dc5.mp4",
           "text": "Slides right out,\n*paratha ready.*",
-          "position": "lower"
+          "position": "upper"
         }
       ],
       "end_card": {
@@ -262,18 +262,18 @@
         {
           "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/hf_20261202_055015_0c8c8756-c908-4dc7-89a1-e3b2629bc95e.mp4",
           "text": "Lahori fish,\n*hot plate pe.*",
-          "position": "lower"
+          "position": "upper"
         },
         {
           "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/hf_20261202_055628_aad230f2-7420-4caa-9cee-079199f133b4.mp4",
           "text": "Crisp outside.\n*Lifts off clean.*",
-          "position": "lower",
+          "position": "upper",
           "duration": 3.0
         },
         {
           "src": "https://d8j0ntlcm91z4.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/hf_20261202_055500_b9a2bf82-22e8-42ca-8c24-e542f5cf4b0a.mp4",
           "text": "Sunday dinner,\n*sab ek saath.*",
-          "position": "lower"
+          "position": "upper"
         }
       ],
       "end_card": {
