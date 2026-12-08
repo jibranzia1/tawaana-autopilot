@@ -45,22 +45,24 @@ Rotate products across weeks so each gets at least one hero moment a fortnight.
 
 ## Stories (2 a day, Instagram + Facebook)
 
-- **1 PM, midday story** (`"slot": "midday"`, `"layout": "tip"`): one full-bleed 9:16 photo with a short tip, feature or "did you know". Reuse unused frames from the week's generation where they fit; otherwise generate one 9:16 image. Keep text short: kicker, 2-line headline, one sentence. Use `"position": "upper"` when the product sits in the lower half of the photo.
+- **1 PM, midday story** (`"slot": "midday"`, `"layout": "tip"`): one full-bleed 9:16 photo with a short tip, feature or "did you know". Composite one 9:16 frame (real product + AI plate/food, see Visual rules). Keep text short: kicker, 2-line headline, one sentence. Leave `position` unset so the text sits in the lower block and the pan stays clear in the upper half.
 - **8 PM, evening story** (`"slot": "evening"`, `"layout": "post"`, `"from_post": "<post id>"`): repurposes that day's feed post. Reels become an 8-second clip with "New reel" pills; carousels and statics become a card of slide 1 with "Swipe through it on our profile". Optional `headline` overrides the post title.
 - Stories are plain images or clips. The Graph API can't add link, poll or music stickers, so the call to action is the handle (`@tawaanapk`) or tawaana.com in the frame.
 
-## Visual rules
+## Visual rules: real product, AI scene (since Dec 2026)
 
-- Generate with Higgsfield, always passing the real product photo as a reference so the cookware matches the store:
-  tawa `tw2-product-tawa.png`, fry pan `tw2-product-frypan.png`, hot plate `tw2-product-hotplate.png` (tawaana.com/cdn/shop/files/).
-- One product per shot, matching the dish: roti/paratha/cheela on the tawa, eggs/kebab/frying in the fry pan, tikka/grills/shallow cooking on the hot plate. Name the shape in the prompt ("flat tawa", "deep fry pan with sloped sides", "wide shallow hot plate with a low straight rim").
-- The product must be clearly visible and at least as prominent as the food (Jibran's rule: product over food).
-- QA rejects any render with a lid, karahi/wok/pot shape, wrong handle, or a hot plate that looks like a fry pan. Regenerate it.
-- Images: `nano_banana_2_1`, 2k. Feed 4:5, Reel frames 9:16. Prompts say "no text, no logos" — all text is added by the renderer.
-- Reel clips: `kling3_0`, pro, 5s, 9:16, sound on (natural sizzle/steam, "no music, no speech"). 3 clips per Reel + end card.
-- Hands are fine; avoid faces (AI faces read fake).
-- Warm light, real Pakistani home kitchen, food looks hot and fresh.
-- Leave empty space where the text goes (top third for covers, bottom for text slides).
+Jibran's direction (8 Dec 2026): fully AI posts looked "way too much AI". Every product in every frame is now a cut-out of the REAL product photo, never generated. AI only makes the background and the food.
+
+- **Pans:** `scripts/compose.py` places the real cut-outs (tawa, fry pan, hot plate; hosted URLs in the script) untouched, with drop and contact shadows, warmth, vignette and grain. Never ask an image model to draw the cookware.
+- **Everything is shot straight down (90° overhead flat lay)**, because the product photos are top-down. Plates and food must be overhead too, or the perspective breaks.
+- **Background plates** (Higgsfield, model `auto`): "Photograph shot straight down from directly overhead (90 degree top-down flat lay) of <surface>. Only around the edges: <props>. The large centre area is completely empty. <light>, realistic phone photo, slight grain. No pans, no pots, no text, no logos." 4:5 for feed, 9:16 for Reels and stories. Good surfaces: matte black gas cooktop (one burner lit low blue), walnut dining table, dark granite counter, beige stone counter, linen breakfast table, off-white zellige tile wall with a steel hook rail (for "hang it" shots).
+- **Food** (Higgsfield, 1:1): "Top-down overhead photo of <dish> isolated on a plain pure white background, sharp food photography. Nothing else in frame. No plate, no pan, no text." Then `python scripts/compose.py cutout in.png out.png` (needs `pip install "rembg[cpu]"`).
+- **Placement** (matches the renderer's text blocks; see the compose.py docstring): 4:5 cover/static → pan low (centre ~540,880, angle -140); 4:5 text slide → pan high (~540,470); 9:16 Reel scenes and midday stories → pan ~520,690, angle -50, diam 900–1000, and leave `position` unset (text goes in the lower block). Food sits inside the pan at the default width so a clear band of granite shows all round.
+- **Reel clips:** no image-to-video on the product (it warps the pan). `compose.py` makes each scene a slow 3–5 s push-in or pull-out over the composite (`zoom` [1.0, 1.08] or reversed). For sound, pass `audio_from` = an older cooking clip with natural sizzle, or leave it out for quiet room tone. 3 scenes per Reel + end card.
+- **Hosting:** upload finished JPG/MP4 with Higgsfield `media_upload` → `curl -X PUT` → `media_confirm`, and use the `d2ol7oe51mr4n9.cloudfront.net/...` read URL as `src`.
+- One product per shot, matching the dish: roti/paratha/cheela on the tawa, eggs/kebab/frying in the fry pan, tikka/grills/shallow cooking on the hot plate. Product over food: the pan is the biggest thing in frame.
+- No hands or faces (they can't be composited convincingly overhead). No lids, karahi, wok, pot or handi anywhere, including in plates.
+- QA: look at every composite before pushing. Reject food bigger than the pan, pans under text, anything not overhead, or visible cut-out halos.
 
 ## Brief format
 
