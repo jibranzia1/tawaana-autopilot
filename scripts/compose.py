@@ -27,6 +27,8 @@ Layout rules (renderer text positions; see PLAYBOOK "Real-product compositing"):
   4:5 cover / static  -> text on top: pan centre ~(540, 880), angle -140 (handle down-right)
   4:5 text slide       -> text at bottom: pan centre ~(540, 470), angle -50 or 40
   9:16 reel / story    -> text lower: pan centre ~(520, 690), angle -50, diam 900-1000
+  16:9 blog hero (1600x900, no text) -> pan centre ~(820, 470), angle -50, diam ~1000
+  3:2 blog inline (1500x1000)        -> pan centre ~(750, 520), angle -50, diam ~1050
 `diam` is a size knob: the pan body renders at about 0.69 x diam.
 Food width defaults to 0.50 x diam (tawa, hot plate) or 0.43 x diam (fry pan).
 The handle points at (94 + angle) degrees, counter-clockwise from 3 o'clock.
@@ -50,7 +52,7 @@ PIECES = {
 }
 FR = {"tawa": 0.2771, "frypan": 0.2620, "hotplate": 0.3026}
 FOOD_K = {"tawa": 0.50, "hotplate": 0.50, "frypan": 0.43}
-SIZES = {"4:5": (1080, 1350), "9:16": (1080, 1920)}
+SIZES = {"4:5": (1080, 1350), "9:16": (1080, 1920), "16:9": (1600, 900), "3:2": (1500, 1000), "1:1": (1200, 1200)}
 CACHE = Path(".cache/compose")
 
 
