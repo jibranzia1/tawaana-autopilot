@@ -20,7 +20,11 @@ Blog: Shopify blog "Kitchen Journal", handle `news`, id `gid://shopify/Blog/1160
    - Sale-day posts only when a Tawaana sale or offer is actually live or confirmed in Shopify at writing time.
 6. **General kitchen and health** – is non-stick safe, PFOA vs PTFE in plain words, cooking with less oil, kitchen setup for small homes, cookware for bachelors and hostels.
 
-Each week: at least one high-intent post (pillar 1, 2 or 3). Check existing articles first (Shopify `articles` query) and never repeat a topic, title angle or main keyword. Existing articles (Oct 2026): non-stick fry pan price, how to clean a non-stick pan, best set for jahez, cast iron vs non-stick tawa, non-stick tawa price.
+Each week: at least one high-intent post (pillar 1, 2 or 3). Check existing articles first (Shopify `articles` query) and never repeat a topic, title angle or main keyword. Existing articles (Oct 2026): non-stick fry pan price, how to clean a non-stick pan, best set for jahez, cast iron vs non-stick tawa, non-stick tawa price. First autopilot article: makki ki roti recipe (18 Dec 2026).
+
+**Don't compete with existing site pages (keyword cannibalisation).** These pages already own their keywords, so never write a new article targeting them; link to them instead: the Tawa Size Chart / size guide page ("tawa size", "tawa size chart"), /pages/care-guide and the blog post how-to-clean-non-stick-pan ("how to clean non stick tawa/pan"), /pages/cast-iron-vs-non-stick (canonical: /blogs/news/cast-iron-tawa-vs-non-stick-tawa), /pages/jahez-cookware-guide (canonical: /blogs/news/best-non-stick-cookware-set-for-jahez). Find the exact page URLs with a Shopify `pages` query.
+
+**Search Console (sc-domain:tawaana.com).** If a Search Console tool is available (Pipeboard Google Console), check queries with impressions but few clicks from the last 90 days and prefer topics that answer them without duplicating the pages above. Baseline 18 Dec 2026: 26 clicks, 816 impressions, avg position 10.9.
 
 ## Facts you may use (re-check prices and offers live in Shopify every run)
 - Products ONLY: Non-Stick Tawa (12", 13", 14"), Non-Stick Fry Pan, Non-Stick Hot Plate, Starter Set (Tawa + Fry Pan), Complete Kitchen (Jahez) Set (Tawa + Fry Pan + Hot Plate), Non-Stick Slotted Turner. No karahi, wok, handi, pot or lid: never mention or picture one as ours.
