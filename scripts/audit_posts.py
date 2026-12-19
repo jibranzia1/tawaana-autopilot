@@ -50,6 +50,8 @@ def main():
     page = os.environ.get("FB_PAGE_ID") or META.get("facebook_page_id")
     ig = os.environ.get("IG_USER_ID") or META.get("instagram_user_id")
     page_token = call("GET", f"{GRAPH}/{page}", token, fields="access_token").get("access_token") or token
+    if not ig:
+        ig = call("GET", f"{GRAPH}/{page}", token, fields="instagram_business_account{id}")["instagram_business_account"]["id"]
     THUMBS.mkdir(parents=True, exist_ok=True)
     out = {"instagram": [], "facebook": []}
 
