@@ -12,7 +12,7 @@ The rules every weekly batch follows. The weekly generator reads this file first
   - Hot plate: wide and shallow with a low straight rim, flatter than the fry pan.
 - What every piece looks like: black granite coating with white speckles, a riveted wooden handle on a short steel neck, two steel rivets, a steel hanging ring at the end of the handle. No lids, no plastic or red handles, no steel bodies.
 - No seasoning needed. Won't rust. Won't warp on high flame. Even, steady heat.
-- Works on gas and electric stoves. Dishwasher safe, hand wash recommended.
+- Works on gas and electric stoves. Recommend hand washing; never claim dishwasher safe (not proven).
 - 1-year replacement warranty: peeling, cracks, warping, manufacturing defects.
 - Never say "cast iron" or "heavy". The line is "Iron, made light." / "super lightweight iron".
 - Care rules (from the care guide): low-to-medium flame, preheat 1–2 min; wooden or silicone spatula only; let it cool before washing; soft sponge, no steel wool; dry fully and hang by the loop; a few drops of oil, no aerosol spray; keep the wooden handle away from ovens and open coal.
@@ -42,6 +42,28 @@ Short sentences. One idea per slide. No emoji walls (max 2 per caption). No excl
 Rotate products across weeks so each gets at least one hero moment a fortnight.
 
 **Coverage rule (fully automatic, no empty days):** the content autopilot checks every day. When the last date in `queue/*.json` is 4 days or less away, it makes the next batch: from the day after that last date through the first Sunday at least 6 days later (7–13 days of content), using the weekday mix above. The week id is the ISO week of the batch's last day (e.g. 5–15 Nov → `2026-W46`). It builds, checks and merges the batch itself, at least 2 days before content would run out. Example: week 45 ends Wed 4 Nov, so the run on Sat 31 Oct makes Thu 5 – Sun 15 Nov (11 posts, 22 stories); the next run is about Wed 11 Nov for 16–22 Nov.
+
+## Content mix (since 20 Dec 2026): think like a social media manager
+
+Jibran (20 Dec 2026): mix product marketing with Pakistani viral/meme moments and events like Quaid Day. Every week of 7 feed posts is about **50% product (3–4), 30% trend/meme (2), 20% event/day (1–2)**. When there is no event that week, the slot goes to product. Keep the weekday formats above; any format can carry any pillar.
+
+**Every post still sells the product.** A meme or event post is only allowed when the tawa, fry pan or hot plate is the hero of the visual and the joke or greeting lands back on it. All visual rules still apply (real product cut-outs, no karahi/wok/handi/pot/lid, no faces).
+
+### Trend and meme posts (pillar `meme`), family-safe desi humour
+- Each batch, web search what is trending in Pakistan right now (Instagram/TikTok Pakistan trends, viral phrases, cricket moments, weather, wedding season, load-shedding, gas pressure, exams, Ammi/rishta jokes). Pick only safe, broadly relatable ones.
+- Make it ours: recreate the format with our own composited visual and our own text. Never copy a meme image, screenshot, trending audio, film still or another creator's content.
+- Formats that work: "POV:" relatable lines, "Ammi vs me", "Expectation vs reality" (sticky purana tawa vs Tawaana), "Tag the friend who…", "Desi kitchen rules", "Rate my paratha 1–10", "Things only desi moms say", text-on-image punchlines in Roman Urdu.
+- **Safety filter (skip the trend if any applies):** politics, politicians, parties, military, religion or sects, real celebrities or influencers or their faces, tragedies, accidents, protests, ethnic or provincial jokes, gender put-downs, body shaming, anything sexual, swearing, competitor brands, anything about Indian or other nations beyond friendly cricket banter. Don't mock customers. When in doubt, skip and post product.
+
+### Event and day posts (pillar `event`)
+Verify each date by web search before using it (moon-sighted dates move). Post on the day, or 1–3 days before for food occasions. Greeting first, product second, never salesy.
+- National: Quaid Day (25 Dec), Pakistan Day (23 Mar), Independence Day (14 Aug), Iqbal Day (9 Nov), Kashmir Solidarity Day (5 Feb, respectful greeting only), Defence Day (6 Sep, respectful greeting only). Never show the Quaid's or Iqbal's face, and never make a joke on national or solemn days. Green and white props, jasmine (national flower) or a small crescent-star motif are fine.
+- Religious: Ramadan (sehri and iftar recipes on the tawa and fry pan), Chaand Raat, Eid ul Fitr, Eid ul Adha (BBQ, tikka and kaleji on the hot plate), Christmas greeting to Pakistani Christians (25 Dec, alongside Quaid Day), Diwali and Holi greetings are fine. Greeting tone only: no religious rulings, verses or jokes.
+- Cricket and culture: PSL, Pakistan matches and Pak vs India (friendly "match wala snack" posts, no trash talk), wedding/shaadi season (Jahez Set), Basant, first winter cold, monsoon (pakoray), Mother's/Father's Day, World Food Day.
+- Sale days: White Friday, 11.11, 12.12, Black Friday. **Organic posts still carry no prices, codes or "sale" words.** Use "gift a kitchen upgrade", "the set everyone's asking for", "link in bio". Paid ads handle offers.
+
+### Stories
+Midday stories can carry a quick meme or poll-style line ("Team gol roti ya team map roti?") once or twice a week; evening stories still repeat the day's feed post.
 
 ## Stories (2 a day, Instagram + Facebook)
 

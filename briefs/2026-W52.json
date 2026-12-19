@@ -307,59 +307,28 @@
       "alt_text": "Potato sticks slid into oil in a Tawaana fry pan on a brass gas burner in a black marble kitchen, stirred golden with a wooden spoon, then served in a bowl with chaat masala sprinkled on top."
     },
     {
-      "id": "2026-12-25-paneer-tikka-3-steps",
+      "id": "2026-12-25-quaid-day",
       "date": "2026-12-25",
-      "type": "carousel",
-      "pillar": "recipe",
-      "title": "Paneer tikka in 3 steps",
+      "type": "image",
+      "pillar": "event",
+      "title": "Quaid Day",
       "slides": [
         {
-          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/91068caf-f4af-4cd8-b20f-db20b6159567.jpg",
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/7a5d03bf-a1bb-485f-a46b-bd6993d5498d.jpg",
           "layout": "cover",
-          "kicker": "Recipe",
-          "headline": "Paneer tikka,\n*3 steps.*",
-          "body": "Right on the hot plate. No grill needed."
-        },
-        {
-          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/6a0ed4a9-2c87-4246-9afc-dc649c6a3158.jpg",
-          "layout": "text",
-          "number": "01",
-          "kicker": "Marinate",
-          "headline": "Dahi, masala,\n*paneer.*",
-          "body": "Toss paneer, capsicum and onion in spiced yogurt. Rest 20 minutes."
-        },
-        {
-          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/526b9949-a62d-48cf-987e-cb56dac5bef2.jpg",
-          "layout": "text",
-          "number": "02",
-          "kicker": "Preheat",
-          "headline": "Medium flame,\n*a few drops of oil.*",
-          "body": "Preheat the hot plate for 1 to 2 minutes."
-        },
-        {
-          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/6f12b225-f2db-439f-979e-3035b60cd9e9.jpg",
-          "layout": "text",
-          "number": "03",
-          "kicker": "Turn",
-          "headline": "Turn until\n*every side is golden.*",
-          "body": "A wooden spatula is all you need. Nothing sticks."
-        },
-        {
-          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/1a930337-37d6-42b8-8d82-2fe6326dd698.jpg",
-          "layout": "closing",
-          "headline": "Tikka night,\n*ghar pe.*",
-          "body": "Non-stick hot plate, 12\" to 14\"."
+          "kicker": "25 December",
+          "headline": "Quaid Day\n*mubarak.*",
+          "body": "Iman, Ittehad, Nazm. Har ghar se shuru."
         }
       ],
-      "alt_text": "Overhead photos of a Tawaana hot plate with black speckled granite coating: paneer tikka with capsicum and onion on a black marble table, marinated paneer on a stone counter, the empty hot plate on a gas burner, and cooked paneer on a walnut counter.",
-      "caption": "Paneer tikka, no grill needed.\n\n1. Marinate paneer, capsicum and onion in spiced dahi.\n2. Preheat the hot plate on medium with a few drops of oil.\n3. Turn until every side is golden.\n\nThe wide, shallow hot plate gives every cube room to brown. Save this for the weekend. tawaana.com",
+      "alt_text": "Overhead photo of a Tawaana flat tawa on an emerald green linen cloth scattered with white jasmine flowers, Pakistan's national flower.",
+      "caption": "Iman. Ittehad. Nazm.\n\nFaith, unity and discipline. Quaid ki teen baatein, aaj bhi har ghar ki buniyaad.\n\nOn his birthday, we're grateful to cook for a country he built.\n\nQuaid Day mubarak, Pakistan. And Merry Christmas to everyone celebrating today.\n\ntawaana.com",
       "hashtags": [
         "#Tawaana",
-        "#PaneerTikka",
-        "#EasyRecipes",
-        "#HotPlate",
-        "#VegetarianRecipes",
-        "#PakistaniFood",
+        "#QuaidDay",
+        "#25December",
+        "#Pakistan",
+        "#QuaidEAzam",
         "#DesiKitchen"
       ]
     },
@@ -411,6 +380,63 @@
         "#ReshmiKebab",
         "#SundayDinner",
         "#HotPlate",
+        "#PakistaniFood",
+        "#DesiKitchen"
+      ]
+    },
+    {
+      "id": "2026-12-28-paneer-tikka-3-steps",
+      "date": "2026-12-28",
+      "type": "carousel",
+      "pillar": "recipe",
+      "title": "Paneer tikka in 3 steps",
+      "slides": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/91068caf-f4af-4cd8-b20f-db20b6159567.jpg",
+          "layout": "cover",
+          "kicker": "Recipe",
+          "headline": "Paneer tikka,\n*3 steps.*",
+          "body": "Right on the hot plate. No grill needed."
+        },
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/6a0ed4a9-2c87-4246-9afc-dc649c6a3158.jpg",
+          "layout": "text",
+          "number": "01",
+          "kicker": "Marinate",
+          "headline": "Dahi, masala,\n*paneer.*",
+          "body": "Toss paneer, capsicum and onion in spiced yogurt. Rest 20 minutes."
+        },
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/526b9949-a62d-48cf-987e-cb56dac5bef2.jpg",
+          "layout": "text",
+          "number": "02",
+          "kicker": "Preheat",
+          "headline": "Medium flame,\n*a few drops of oil.*",
+          "body": "Preheat the hot plate for 1 to 2 minutes."
+        },
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/6f12b225-f2db-439f-979e-3035b60cd9e9.jpg",
+          "layout": "text",
+          "number": "03",
+          "kicker": "Turn",
+          "headline": "Turn until\n*every side is golden.*",
+          "body": "A wooden spatula is all you need. Nothing sticks."
+        },
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/1a930337-37d6-42b8-8d82-2fe6326dd698.jpg",
+          "layout": "closing",
+          "headline": "Tikka night,\n*ghar pe.*",
+          "body": "Non-stick hot plate, 12\" to 14\"."
+        }
+      ],
+      "alt_text": "Overhead photos of a Tawaana hot plate with black speckled granite coating: paneer tikka with capsicum and onion on a black marble table, marinated paneer on a stone counter, the empty hot plate on a gas burner, and cooked paneer on a walnut counter.",
+      "caption": "Paneer tikka, no grill needed.\n\n1. Marinate paneer, capsicum and onion in spiced dahi.\n2. Preheat the hot plate on medium with a few drops of oil.\n3. Turn until every side is golden.\n\nThe wide, shallow hot plate gives every cube room to brown. Save this for the weekend. tawaana.com",
+      "hashtags": [
+        "#Tawaana",
+        "#PaneerTikka",
+        "#EasyRecipes",
+        "#HotPlate",
+        "#VegetarianRecipes",
         "#PakistaniFood",
         "#DesiKitchen"
       ]
@@ -541,17 +567,17 @@
       "date": "2026-12-25",
       "slot": "midday",
       "layout": "tip",
-      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/192a2c3a-ec40-4c68-82c5-c05421cdaf83.jpg",
-      "kicker": "Lunch idea",
-      "headline": "Grilled sandwich,\n*hot plate pe.*",
-      "body": "Wide enough for two at once. Golden on both sides."
+      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/34728f51-8cc1-4747-a864-cb5a62230b11.jpg",
+      "kicker": "25 December",
+      "headline": "Merry *Christmas.*",
+      "body": "To every Pakistani Christian family: khushiyon bhara din mubarak."
     },
     {
       "id": "2026-12-25-story-evening",
       "date": "2026-12-25",
       "slot": "evening",
       "layout": "post",
-      "from_post": "2026-12-25-paneer-tikka-3-steps"
+      "from_post": "2026-12-25-quaid-day"
     },
     {
       "id": "2026-12-26-story-midday",
@@ -586,6 +612,23 @@
       "slot": "evening",
       "layout": "post",
       "from_post": "2026-12-27-reshmi-kebab"
+    },
+    {
+      "id": "2026-12-28-story-midday",
+      "date": "2026-12-28",
+      "slot": "midday",
+      "layout": "tip",
+      "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/192a2c3a-ec40-4c68-82c5-c05421cdaf83.jpg",
+      "kicker": "Lunch idea",
+      "headline": "Grilled sandwich,\n*hot plate pe.*",
+      "body": "Wide enough for two at once. Golden on both sides."
+    },
+    {
+      "id": "2026-12-28-story-evening",
+      "date": "2026-12-28",
+      "slot": "evening",
+      "layout": "post",
+      "from_post": "2026-12-28-paneer-tikka-3-steps"
     }
   ]
 }
