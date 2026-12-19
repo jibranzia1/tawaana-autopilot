@@ -91,6 +91,34 @@ Jibran's direction (8 Dec 2026): fully AI posts looked "way too much AI". Every 
 - No hands or faces (they can't be composited convincingly overhead). No lids, karahi, wok, pot or handi anywhere, including in plates.
 - QA: look at every composite before pushing. Reject food bigger than the pan, pans under text, anything not overhead, or visible cut-out halos.
 
+## Premium look, never "AI-looking" (since 20 Dec 2026)
+
+Jibran (20 Dec 2026): every new post must look premium and elite, not AI. Treat this as a gate: a frame that fails any check below is regenerated or dropped, never posted.
+
+**Art direction**
+- Editorial, quiet luxury: think a high-end cookware brand's lookbook, not a stock-photo ad. One hero (the real pan), generous negative space, at most 3–4 props, all at the edges.
+- Palette: charcoal, walnut, cream/linen, matte black, brushed brass, with the copper text accent. Muted, warm, slightly desaturated. No neon, no oversaturated reds/greens, no HDR glow, no heavy vignettes.
+- Light: one soft natural source (window light from one side, or warm evening lamp). Real shadows that fall the same way as the pan's shadow. No rim-light halos, no studio "everything lit" look.
+- Texture over polish: linen weave, wood grain, stone pores, flour dust, a few crumbs, a drip of ghee, light steam. Slight phone/film grain. Nothing glossy, plastic or perfectly symmetrical.
+- Surfaces: rotate between the approved plates (matte black hob with brass burner, black/green-black marble, walnut table, beige stone, linen breakfast table, zellige wall). Never the same surface on more than 2 posts in a row.
+- Food: real home-cooked proportions, natural char and browning, sparse garnish. Food never larger than the pan.
+
+**AI tells to reject (check every frame at full size)**
+- Warped or melted cutlery, props that merge into each other, duplicated props, impossible reflections or steam.
+- Plastic-looking or overly uniform food, perfect circles, repeated identical pieces.
+- Any generated text, letters, logos or labels in the plate (jars, packets, newspapers).
+- Hands with wrong finger counts or rubbery skin; any face.
+- Mismatched perspective (plate not truly overhead), lighting direction that disagrees with the pan's shadow, cut-out halos around the pan or food.
+- Over-smooth "airbrushed" surfaces with no grain.
+
+**Typography and layout**
+- Only the brand fonts and the renderer's layouts. Short copy: kicker, two-line headline, one sentence at most. Never fill the frame with text.
+- Memes stay premium too: a clean typographic punchline on an editorial photo, in our fonts, not Impact-font templates, sticker clutter, emoji spam or screenshot collages.
+
+**Plate prompt add-on** (append to every background-plate prompt): "editorial food magazine photograph, muted warm tones, soft single-source natural light, real textures and slight film grain, minimal props, nothing glossy or CGI, no text anywhere."
+
+**Self-review before merging a batch:** put every composite on a contact sheet and ask: would this sit on a premium cookware brand's Instagram next to real photography? If not, redo it.
+
 ## Brief format
 
 `briefs/<YYYY>-W<ww>.json` on branch `week/<YYYY>-W<ww>`:
