@@ -1,0 +1,40 @@
+name: Audit posts (read only)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [audit/RUN]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pillow
+      - name: List posts
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+        run: python scripts/audit_posts.py
+      - name: Save
+        run: |
+          git config user.name "tawaana-autopilot"
+          git config user.email "actions@users.noreply.github.com"
+          git add audit
+          git diff --cached --quiet && exit 0
+          git commit -m "Post audit"
+          git pull --rebase --quiet && git push
