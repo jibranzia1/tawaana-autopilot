@@ -49,20 +49,22 @@
     {
       "id": "2026-12-31-new-year-resolution",
       "date": "2026-12-31",
-      "type": "image",
+      "type": "reel",
       "pillar": "event",
       "title": "New year resolution: no more sticky roti",
       "time": "19:30",
       "status": "approved",
       "media": [
-        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2026-12-31-new-year-resolution/slide-01.jpg"
+        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2026-12-31-new-year-resolution/reel.mp4"
       ],
       "files": [
-        "docs/media/2027-W01/2026-12-31-new-year-resolution/slide-01.jpg"
+        "docs/media/2027-W01/2026-12-31-new-year-resolution/reel.mp4"
       ],
+      "cover": "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2026-12-31-new-year-resolution/cover.jpg",
+      "cover_file": "docs/media/2027-W01/2026-12-31-new-year-resolution/cover.jpg",
       "caption": "Saal khatam, chipakti roti bhi khatam.\n\nOur only resolution for 2027: every paratha lifts off clean.\n\nThe flat Tawaana tawa has a PFOA-free granite non-stick coating and even, steady heat, so lachha layers turn golden without sticking.\n\nWhat's your kitchen resolution? Tell us below. tawaana.com\n\n#Tawaana #NewYear2027 #NewYearResolution #LachhaParatha #NonStickTawa #DesiKitchen",
       "fb_caption": "Saal khatam, chipakti roti bhi khatam.\n\nOur only resolution for 2027: every paratha lifts off clean.\n\nThe flat Tawaana tawa has a PFOA-free granite non-stick coating and even, steady heat, so lachha layers turn golden without sticking.\n\nWhat's your kitchen resolution? Tell us below. tawaana.com",
-      "alt_text": "Overhead photo of a golden lachha paratha on a black speckled Tawaana tawa on a dark wooden table with a brass candle, dried orange slices and a linen napkin."
+      "alt_text": "A lachha paratha laid on a flat black speckled Tawaana tawa on a brass gas burner in a black marble kitchen, flipped clean with a wooden spatula, then drizzled with ghee beside a lit candle."
     },
     {
       "id": "2027-01-01-new-year-kitchen-habits",
@@ -111,20 +113,22 @@
     {
       "id": "2027-01-03-sunday-pakoray",
       "date": "2027-01-03",
-      "type": "image",
+      "type": "reel",
       "pillar": "family",
       "title": "Sunday pakoray in the fry pan",
       "time": "19:30",
       "status": "approved",
       "media": [
-        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-03-sunday-pakoray/slide-01.jpg"
+        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-03-sunday-pakoray/reel.mp4"
       ],
       "files": [
-        "docs/media/2027-W01/2027-01-03-sunday-pakoray/slide-01.jpg"
+        "docs/media/2027-W01/2027-01-03-sunday-pakoray/reel.mp4"
       ],
+      "cover": "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-03-sunday-pakoray/cover.jpg",
+      "cover_file": "docs/media/2027-W01/2027-01-03-sunday-pakoray/cover.jpg",
       "caption": "Sardi ki Sunday, chai aur pakoray.\n\nThe deep Tawaana fry pan with sloped sides holds the oil, so pakoray fry up golden and crisp without splashing everywhere.\n\nSuper lightweight iron and a wooden handle, easy to lift and pour.\n\nKaun kaun aa raha hai? tawaana.com\n\n#Tawaana #Pakoray #SundayChai #NonStickFryPan #WinterSnacks #PakistaniFood",
       "fb_caption": "Sardi ki Sunday, chai aur pakoray.\n\nThe deep Tawaana fry pan with sloped sides holds the oil, so pakoray fry up golden and crisp without splashing everywhere.\n\nSuper lightweight iron and a wooden handle, easy to lift and pour.\n\nKaun kaun aa raha hai? tawaana.com",
-      "alt_text": "Overhead photo of golden besan pakoras in a black speckled Tawaana fry pan on a dark granite counter with a glass of chai, imli chutney and green chillies."
+      "alt_text": "Hands drop besan pakora batter into hot oil in a deep black speckled Tawaana fry pan on a granite counter, a wooden slotted spatula lifts golden pakoray, then they rest in the pan beside a glass of chai."
     },
     {
       "id": "2027-01-04-gol-ya-map-roti",
@@ -215,28 +219,22 @@
     {
       "id": "2027-01-08-anda-paratha-3-steps",
       "date": "2027-01-08",
-      "type": "carousel",
+      "type": "reel",
       "pillar": "recipe",
       "title": "Anda paratha in 3 steps",
       "time": "19:30",
       "status": "approved",
       "media": [
-        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-08-anda-paratha-3-steps/slide-01.jpg",
-        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-08-anda-paratha-3-steps/slide-02.jpg",
-        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-08-anda-paratha-3-steps/slide-03.jpg",
-        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-08-anda-paratha-3-steps/slide-04.jpg",
-        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-08-anda-paratha-3-steps/slide-05.jpg"
+        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-08-anda-paratha-3-steps/reel.mp4"
       ],
       "files": [
-        "docs/media/2027-W01/2027-01-08-anda-paratha-3-steps/slide-01.jpg",
-        "docs/media/2027-W01/2027-01-08-anda-paratha-3-steps/slide-02.jpg",
-        "docs/media/2027-W01/2027-01-08-anda-paratha-3-steps/slide-03.jpg",
-        "docs/media/2027-W01/2027-01-08-anda-paratha-3-steps/slide-04.jpg",
-        "docs/media/2027-W01/2027-01-08-anda-paratha-3-steps/slide-05.jpg"
+        "docs/media/2027-W01/2027-01-08-anda-paratha-3-steps/reel.mp4"
       ],
+      "cover": "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-08-anda-paratha-3-steps/cover.jpg",
+      "cover_file": "docs/media/2027-W01/2027-01-08-anda-paratha-3-steps/cover.jpg",
       "caption": "Anda paratha, ready in minutes.\n\n1. Half-cook the paratha on a preheated tawa.\n2. Pour beaten egg with pyaaz and hari mirch, and lay the paratha on top.\n3. One easy flip until golden.\n\nThe flat Tawaana tawa makes the flip easy, and the granite non-stick keeps the egg from sticking. tawaana.com\n\n#Tawaana #AndaParatha #DesiBreakfast #EasyRecipes #NonStickTawa #PakistaniFood",
       "fb_caption": "Anda paratha, ready in minutes.\n\n1. Half-cook the paratha on a preheated tawa.\n2. Pour beaten egg with pyaaz and hari mirch, and lay the paratha on top.\n3. One easy flip until golden.\n\nThe flat Tawaana tawa makes the flip easy, and the granite non-stick keeps the egg from sticking. tawaana.com",
-      "alt_text": "Overhead photos of a black speckled Tawaana tawa with a paratha, a thin layer of beaten egg with onion and chilli, and a golden anda paratha, on linen and oak."
+      "alt_text": "A paratha laid on a flat black speckled Tawaana tawa on a beige stone kitchen counter, beaten egg with onion and chilli poured over, then flipped clean with a wooden spatula."
     },
     {
       "id": "2027-01-09-wooden-spatula-rule",
@@ -259,20 +257,22 @@
     {
       "id": "2027-01-10-sunday-chapli-kebab",
       "date": "2027-01-10",
-      "type": "image",
+      "type": "reel",
       "pillar": "family",
       "title": "Sunday chapli kebab on the hot plate",
       "time": "19:30",
       "status": "approved",
       "media": [
-        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-10-sunday-chapli-kebab/slide-01.jpg"
+        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-10-sunday-chapli-kebab/reel.mp4"
       ],
       "files": [
-        "docs/media/2027-W01/2027-01-10-sunday-chapli-kebab/slide-01.jpg"
+        "docs/media/2027-W01/2027-01-10-sunday-chapli-kebab/reel.mp4"
       ],
+      "cover": "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/2027-01-10-sunday-chapli-kebab/cover.jpg",
+      "cover_file": "docs/media/2027-W01/2027-01-10-sunday-chapli-kebab/cover.jpg",
       "caption": "Sunday ka plan: Peshawari chapli kebab.\n\nThe wide Tawaana hot plate gives each kebab room, so the edges turn crisp instead of steaming.\n\nThe PFOA-free granite coating lets them flip clean with a wooden spatula, with just a little oil.\n\nNaan, raita, pyaaz. Sab ek saath. tawaana.com\n\n#Tawaana #ChapliKebab #SundayDinner #HotPlate #PakistaniFood #DesiKitchen",
       "fb_caption": "Sunday ka plan: Peshawari chapli kebab.\n\nThe wide Tawaana hot plate gives each kebab room, so the edges turn crisp instead of steaming.\n\nThe PFOA-free granite coating lets them flip clean with a wooden spatula, with just a little oil.\n\nNaan, raita, pyaaz. Sab ek saath. tawaana.com",
-      "alt_text": "Overhead photo of chapli kebabs with tomato slices on a wide black speckled Tawaana hot plate on a walnut table with raita, onion rings and naan."
+      "alt_text": "Hands place chapli kebabs topped with tomato slices on a wide black speckled Tawaana hot plate on a gas range, one is flipped to show a crisp underside, then they rest beside naan and raita."
     }
   ],
   "stories": [
@@ -345,13 +345,13 @@
       "id": "2026-12-31-story-evening",
       "date": "2026-12-31",
       "slot": "evening",
-      "type": "image",
+      "type": "video",
       "status": "approved",
       "media": [
-        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/stories/2026-12-31-story-evening.jpg"
+        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/stories/2026-12-31-story-evening.mp4"
       ],
       "files": [
-        "docs/media/2027-W01/stories/2026-12-31-story-evening.jpg"
+        "docs/media/2027-W01/stories/2026-12-31-story-evening.mp4"
       ]
     },
     {
@@ -423,13 +423,13 @@
       "id": "2027-01-03-story-evening",
       "date": "2027-01-03",
       "slot": "evening",
-      "type": "image",
+      "type": "video",
       "status": "approved",
       "media": [
-        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/stories/2027-01-03-story-evening.jpg"
+        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/stories/2027-01-03-story-evening.mp4"
       ],
       "files": [
-        "docs/media/2027-W01/stories/2027-01-03-story-evening.jpg"
+        "docs/media/2027-W01/stories/2027-01-03-story-evening.mp4"
       ]
     },
     {
@@ -553,13 +553,13 @@
       "id": "2027-01-08-story-evening",
       "date": "2027-01-08",
       "slot": "evening",
-      "type": "image",
+      "type": "video",
       "status": "approved",
       "media": [
-        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/stories/2027-01-08-story-evening.jpg"
+        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/stories/2027-01-08-story-evening.mp4"
       ],
       "files": [
-        "docs/media/2027-W01/stories/2027-01-08-story-evening.jpg"
+        "docs/media/2027-W01/stories/2027-01-08-story-evening.mp4"
       ]
     },
     {
@@ -605,13 +605,13 @@
       "id": "2027-01-10-story-evening",
       "date": "2027-01-10",
       "slot": "evening",
-      "type": "image",
+      "type": "video",
       "status": "approved",
       "media": [
-        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/stories/2027-01-10-story-evening.jpg"
+        "https://jibranzia1.github.io/tawaana-autopilot/media/2027-W01/stories/2027-01-10-story-evening.mp4"
       ],
       "files": [
-        "docs/media/2027-W01/stories/2027-01-10-story-evening.jpg"
+        "docs/media/2027-W01/stories/2027-01-10-story-evening.mp4"
       ]
     }
   ]
