@@ -6,7 +6,7 @@ Blog: Shopify blog "Kitchen Journal", handle `news`, id `gid://shopify/Blog/1160
 
 ## Content mix (rotate; never two of the same pillar in one week)
 1. **Buying guides / price** – "<product> price in Pakistan", "best tawa for roti", "which size tawa for a family of 5", "what to put in a jahez kitchen".
-2. **Comparisons (categories only, never a competitor brand name)** – Tawaana-style granite non-stick vs raw iron tawa, vs cheap Teflon, vs aluminium, vs steel, vs clay; tawa vs hot plate vs fry pan for a dish; gas vs electric cooking.
+2. **Comparisons (categories only, never a competitor brand name)** – Tawaana-style granite non-stick vs raw iron tawa, vs cheap Teflon, vs aluminium, vs steel, vs clay; tawa vs hot plate vs fry pan for a dish.
 3. **How-to, care and recipes on the right pan** – desi recipes that show the product doing the job (paratha, roti, cheela, omelette, shami/chapli kebab, tikka, fish, pakoray, gajar halwa), care and cleaning, heat control, how to stop roti sticking.
 4. **Why Tawaana** – PFOA-free granite coating explained, super lightweight iron, 1-year replacement warranty, Cash on Delivery and phone confirmation, riveted wooden handle with hanging loop, how we pick sizes.
 5. **Seasonal, national days and sale days (Pakistan)** – publish 5 to 10 days *before* the date. Verify every date with a web search first (Islamic dates move with the moon).
@@ -28,7 +28,7 @@ Each week: at least one high-intent post (pillar 1, 2 or 3). Check existing arti
 
 ## Facts you may use (re-check prices and offers live in Shopify every run)
 - Products ONLY: Non-Stick Tawa (12", 13", 14"), Non-Stick Fry Pan, Non-Stick Hot Plate, Starter Set (Tawa + Fry Pan), Complete Kitchen (Jahez) Set (Tawa + Fry Pan + Hot Plate), Non-Stick Slotted Turner. No karahi, wok, handi, pot or lid: never mention or picture one as ours.
-- Super lightweight iron body; PFOA-free granite non-stick coating; no seasoning needed, no rust; riveted wooden handle with a hanging loop; works on gas and electric; 1-year replacement warranty; Cash on Delivery across Pakistan; order confirmed by a phone call before dispatch; WhatsApp +92 371 9261386.
+- Super lightweight iron body; PFOA-free granite non-stick coating; no seasoning needed, no rust; riveted wooden handle with a hanging loop; made for gas stoves (never claim electric or induction); 1-year replacement warranty; Cash on Delivery across Pakistan; order confirmed by a phone call before dispatch; WhatsApp +92 371 9261386.
 - Never describe Tawaana as "cast iron" or "heavy" (comparing with a raw cast iron tawa as a category is fine). Do NOT claim dishwasher safe (not yet proven). No health or medical claims beyond "PFOA-free" and "needs less oil".
 - Prices and offers: only what is live in Shopify at writing time (product prices, compare-at prices, active discounts such as WELCOME10, PREPAID10, the turner add-on, free-delivery threshold from the site). Write prices as "Rs 3,490". Say "at the time of writing" next to prices.
 - No fake reviews, quotes or testimonials. No invented statistics; cite a reputable source with a link if you use a number about health or materials.

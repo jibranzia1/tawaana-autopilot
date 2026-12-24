@@ -12,7 +12,7 @@ The rules every weekly batch follows. The weekly generator reads this file first
   - Hot plate: wide and shallow with a low straight rim, flatter than the fry pan.
 - What every piece looks like: black granite coating with white speckles, a riveted wooden handle on a short steel neck, two steel rivets, a steel hanging ring at the end of the handle. No lids, no plastic or red handles, no steel bodies.
 - No seasoning needed. Won't rust. Won't warp on high flame. Even, steady heat.
-- Works on gas and electric stoves. Recommend hand washing; never claim dishwasher safe (not proven).
+- Made for gas stoves (product cards say "Made for gas stoves" since 24 Dec 2026). Never claim electric or induction. Recommend hand washing; never claim dishwasher safe (not proven).
 - 1-year replacement warranty: peeling, cracks, warping, manufacturing defects.
 - Never say "cast iron" or "heavy". The line is "Iron, made light." / "super lightweight iron".
 - Care rules (from the care guide): low-to-medium flame, preheat 1–2 min; wooden or silicone spatula only; let it cool before washing; soft sponge, no steel wool; dry fully and hang by the loop; a few drops of oil, no aerosol spray; keep the wooden handle away from ovens and open coal.
@@ -90,6 +90,16 @@ Jibran's direction (8 Dec 2026): fully AI posts looked "way too much AI". Every 
 - One product per shot, matching the dish: roti/paratha/cheela on the tawa, eggs/kebab/frying in the fry pan, tikka/grills/shallow cooking on the hot plate. Product over food: the pan is the biggest thing in frame.
 - No hands or faces (they can't be composited convincingly overhead). No lids, karahi, wok, pot or handi anywhere, including in plates.
 - QA: look at every composite before pushing. Reject food bigger than the pan, pans under text, anything not overhead, or visible cut-out halos.
+
+## Higgsfield credit budget (since 24 Dec 2026)
+
+Jibran (24 Dec 2026): about **3,000 credits a month** are for organic content; plan weekly and never overspend on one Reel.
+- **Weekly cap: 650 credits** per 7 days of content (a 14-day batch may use up to 1,300). Check `balance` before each batch; if it is under 1,000, make one Reel a week and say so in the PR.
+- **Reels are required:** every week gets **2 Reels** (Mon tawa hero + Thu or Sun fry pan / hot plate), rotating the three pans. A batch with no Reels is incomplete.
+- **Per Reel: one Seedance 2.5 generation (12 s, 720p, 84 credits). Hard cap 150 credits per Reel.** If a shot drifts, fix only that shot once (4–5 s, ~30 credits). If it still fails, use the two good shots and a composite still as the third scene; never regenerate a whole Reel twice.
+- Stills: about 2–4 credits each; reuse approved plates and food cut-outs where they fit instead of generating new ones.
+- No 1080p, no 15 s+, no `count` > 1 and no variants for organic Reels. Bigger pieces (brand film, ad sets) need Jibran's yes on a concept first.
+- Log the credits used in the batch PR description.
 
 ## Premium look, never "AI-looking" (since 20 Dec 2026)
 
