@@ -1,0 +1,15 @@
+{
+  "channel": "Tawaana (bansanwar123@gmail.com), Google Cloud project tawaana-autopilot",
+  "start_date": "2026-12-27",
+  "category_id": "26",
+  "tags": ["Tawaana", "non stick tawa", "tawa", "desi cooking", "Pakistani food", "roti", "paratha", "nonstick cookware", "kitchen"],
+  "max_per_run": 2,
+  "backfill_time": "12:30",
+  "backfill": [
+    {"id": "2026-12-10-masala-omelette-reel", "date": "2026-12-28"},
+    {"id": "2026-12-13-lahori-fish-reel", "date": "2026-12-30"},
+    {"id": "2026-12-20-malai-boti-reel", "date": "2027-01-02"},
+    {"id": "2026-12-21-methi-paratha-reel", "date": "2027-01-05"},
+    {"id": "2026-12-24-masala-fries-reel", "date": "2027-01-07"}
+  ]
+}

@@ -60,6 +60,14 @@ jobs:
           if [ -n "${{ github.event.inputs.post_id }}" ]; then ARGS="$ARGS --post-id ${{ github.event.inputs.post_id }}"; fi
           python scripts/publish.py $ARGS
 
+      - name: YouTube Shorts
+        if: always() && github.event.inputs.dry_run != 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/youtube.py
+
       - name: Save publish log
         if: always()
         run: |
