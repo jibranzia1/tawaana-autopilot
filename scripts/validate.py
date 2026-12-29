@@ -43,6 +43,11 @@ def check_post(p: dict, errs: list[str], warns: list[str]):
     for pat in BANNED:
         if re.search(pat, cap, re.I):
             warns.append(f"{pid}: caption matches banned pattern {pat!r} (organic posts stay non-salesy)")
+    hard = re.compile(r"jah[ae]i?z|dowry|\bbari\b|dulhan set|bridal set|rukhsati", re.I)
+    blob = json.dumps({k: p.get(k) for k in ("id", "title", "caption", "alt_text", "slides", "scenes", "cover", "end_card", "headline", "body", "kicker")}, ensure_ascii=False)
+    published = json.loads((ROOT / "log" / "published.json").read_text()) if (ROOT / "log" / "published.json").exists() else {}
+    if hard.search(blob) and pid not in published:
+        errs.append(f"{pid}: banned wedding wording ({hard.search(blob).group(0)!r}); use 'Shaadi Gift Set' / 'shaadi gift'")
     if len(p["media"]) != len(p["files"]):
         errs.append(f"{pid}: media/files length mismatch")
     if p["type"] == "carousel" and not 2 <= len(p["files"]) <= 10:
