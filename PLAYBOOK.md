@@ -5,7 +5,7 @@ The rules every weekly batch follows. The weekly generator reads this file first
 ## Brand facts (only claim what is here)
 
 - Product: super lightweight iron body with PFOA-free granite non-stick coating, wooden handle with hanging loop.
-- Range: Tawa (12", 13", 14"), Fry Pan (20–30cm), Hot Plate (12", 13", 14"). Sets: Starter Set (tawa + fry pan) and Complete (Jahez) Set (tawa + fry pan + hot plate).
+- Range: Tawa (12", 13", 14"), Fry Pan (20–30cm), Hot Plate (12", 13", 14"). Sets: Starter Set (tawa + fry pan) and Shaadi Gift Set (tawa + fry pan + hot plate).
 - **Tawaana does NOT sell a karahi, wok, handi, pot or any glass lid.** Never show, name or imply one, not even in the background or as a gift. Only these three pieces exist:
   - Tawa: flat, almost no rim.
   - Fry pan: deep with sloped sides.
@@ -59,7 +59,7 @@ Jibran (20 Dec 2026): mix product marketing with Pakistani viral/meme moments an
 Verify each date by web search before using it (moon-sighted dates move). Post on the day, or 1–3 days before for food occasions. Greeting first, product second, never salesy.
 - National: Quaid Day (25 Dec), Pakistan Day (23 Mar), Independence Day (14 Aug), Iqbal Day (9 Nov), Kashmir Solidarity Day (5 Feb, respectful greeting only), Defence Day (6 Sep, respectful greeting only). Never show the Quaid's or Iqbal's face, and never make a joke on national or solemn days. Green and white props, jasmine (national flower) or a small crescent-star motif are fine.
 - Religious: Ramadan (sehri and iftar recipes on the tawa and fry pan), Chaand Raat, Eid ul Fitr, Eid ul Adha (BBQ, tikka and kaleji on the hot plate), Christmas greeting to Pakistani Christians (25 Dec, alongside Quaid Day), Diwali and Holi greetings are fine. Greeting tone only: no religious rulings, verses or jokes.
-- Cricket and culture: PSL, Pakistan matches and Pak vs India (friendly "match wala snack" posts, no trash talk), wedding/shaadi season (Jahez Set), Basant, first winter cold, monsoon (pakoray), Mother's/Father's Day, World Food Day.
+- Cricket and culture: PSL, Pakistan matches and Pak vs India (friendly "match wala snack" posts, no trash talk), wedding/shaadi season (Shaadi Gift Set), Basant, first winter cold, monsoon (pakoray), Mother's/Father's Day, World Food Day.
 - Sale days: White Friday, 11.11, 12.12, Black Friday. **Organic posts still carry no prices, codes or "sale" words.** Use "gift a kitchen upgrade", "the set everyone's asking for", "link in bio". Paid ads handle offers.
 
 ### Stories
@@ -158,3 +158,6 @@ Jibran (20 Dec 2026): every new post must look premium and elite, not AI. Treat 
 ```
 
 `*word*` renders in copper italic. `\n` breaks a line. Captions: hook line first, 3–6 short lines, soft CTA, hashtags are appended from the `hashtags` list (5–8 tags).
+
+## Banned wedding wording (since 29 Dec 2026)
+Never write the word for dowry (J-a-h-e-z, also "jahaiz") anywhere: captions, slide text, hashtags, alt text, Reel text, stories, blogs, file names or post ids. Also avoid Dowry, Bari, Dulhan/Bridal Set and Rukhsati Set. The 3-piece set is the **Shaadi Gift Set**; say "wedding cookware" or "a shaadi gift" instead.
