@@ -1,1 +1,45 @@
-__WF__
+name: Import media zip
+
+# Unzips one or more zip files from the Higgsfield CDN into the repo and commits them
+# to the given branch (used for batches too big for the API commit route).
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Comma-separated Higgsfield media ids of .zip files (d2ol7oe51mr4n9.cloudfront.net)"
+        required: true
+      branch:
+        description: "Branch to commit to (created from main if missing)"
+        required: true
+      message:
+        description: "Commit message"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Import
+        env:
+          IDS: ${{ github.event.inputs.ids }}
+          BRANCH: ${{ github.event.inputs.branch }}
+          MSG: ${{ github.event.inputs.message }}
+        run: |
+          set -e
+          git config user.name "tawaana-autopilot"
+          git config user.email "autopilot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$BRANCH"; then git checkout "$BRANCH"; else git checkout -b "$BRANCH"; fi
+          for id in $(echo "$IDS" | tr ',' ' '); do
+            case "$id" in *[!0-9a-f-]*) echo "bad id"; exit 1;; esac
+            curl -fsSL -o /tmp/m.zip "https://d2ol7oe51mr4n9.cloudfront.net/user_3Du5wwrdWjcyZSjZvAB6BzDNRDJ/$id.zip"
+            unzip -o -q /tmp/m.zip -d .
+          done
+          git add -A
+          git commit -m "$MSG" || echo "nothing to commit"
+          git push origin "$BRANCH"
