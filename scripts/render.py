@@ -205,7 +205,7 @@ def reel_cover(cover: dict, photo: Path, logo: Path | None) -> str:
     """Reel cover (9:16). Key text sits in the centre 4:5 crop so it reads in the profile grid."""
     css = _base_css(REEL_W, REEL_H)
     if cover.get("plain"):  # finished edits already carry their own title card: use the frame as it is
-        return _doc(css, f'<div class="frame"><img class="photo" src="file://{photo}"></div>')
+        return _doc(css, f'<div class="frame"><img class="photo" src="file://{photo}"><div class="headline" style="position:absolute;opacity:0">.</div></div>')
     inner = f"""
 <div class="frame"><img class="photo" src="file://{photo}">
   <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,10,9,0) 20%,rgba(11,10,9,.80) 48%,rgba(11,10,9,.80) 62%,rgba(11,10,9,0) 82%)"></div>
