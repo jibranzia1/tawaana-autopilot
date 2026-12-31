@@ -1,0 +1,468 @@
+{
+  "week": "2027-W01-fun",
+  "default_time": "13:30",
+  "posts": [
+    {
+      "id": "2027-01-01-main-character-2027",
+      "date": "2027-01-01",
+      "time": "13:30",
+      "type": "reel",
+      "pillar": "meme",
+      "title": "2027: main character energy",
+      "scenes": [
+        {
+          "src": "assets/fun/2027-W01/r4a.mp4",
+          "text": "2027 ka pehla din.\n*Main character* energy.",
+          "duration": 3.5,
+          "mute": true
+        },
+        {
+          "src": "assets/fun/2027-W01/r4b.mp4",
+          "text": "Resolution #1:\nno more *chipakti roti.*",
+          "duration": 3.0,
+          "mute": true
+        },
+        {
+          "src": "assets/fun/2027-W01/r4c.mp4",
+          "text": "And my co-star?\n*The tawa.*",
+          "duration": 3.5,
+          "mute": true
+        }
+      ],
+      "end_card": {
+        "headline": "Naya saal,\n*naya tawa.*",
+        "sub": "tawaana.com"
+      },
+      "cover": {
+        "src": "assets/fun/2027-W01/dsc00243.jpg",
+        "kicker": "2027",
+        "headline": "Main character\n*energy.*"
+      },
+      "caption": "2027 ka plan: main character energy, zero chipakti roti. 🎬\n\nOur co-star this year is the super lightweight iron tawa with a PFOA-free granite non-stick coating.\n\nWhat's your 2027 kitchen resolution? Tell us below. tawaana.com",
+      "hashtags": [
+        "#Tawaana",
+        "#NewYear2027",
+        "#MainCharacter",
+        "#DesiKitchen",
+        "#NonStickTawa",
+        "#PakistaniFood"
+      ],
+      "audio": "assets/fun/2027-W01/music-tabla.mp3",
+      "audio_volume": 0.55
+    },
+    {
+      "id": "2027-01-02-rishta-aunty",
+      "date": "2027-01-02",
+      "time": "13:30",
+      "type": "image",
+      "pillar": "meme",
+      "title": "Rishta aunty asks",
+      "slides": [
+        {
+          "src": "assets/fun/2027-W01/dsc00250.jpg",
+          "layout": "cover",
+          "kicker": "Rishta aunty:",
+          "headline": "\"Beta, khana banana\n*aata hai?*\"",
+          "body": "Me: (holds up the answer)"
+        }
+      ],
+      "alt_text": "Haifa holding a Tawaana non-stick tawa up beside her face against a green velvet curtain.",
+      "caption": "Rishta aunty: \"Beta, khana banana aata hai?\"\nMe: *holds up the tawa* 😌\n\nGol roti guaranteed? Maybe not. Chipakti roti? Never again.\n\nTag the friend who needs this answer ready. tawaana.com",
+      "hashtags": [
+        "#Tawaana",
+        "#DesiHumour",
+        "#RishtaAunty",
+        "#DesiKitchen",
+        "#NonStickTawa"
+      ]
+    },
+    {
+      "id": "2027-01-03-baji-parcel",
+      "date": "2027-01-03",
+      "time": "13:30",
+      "type": "reel",
+      "pillar": "meme",
+      "title": "Baji, parcel aaya hai",
+      "scenes": [
+        {
+          "src": "assets/fun/2027-W01/r5a.mp4",
+          "text": "Courier: \"Baji,\n*parcel aaya hai.*\"",
+          "duration": 3.8,
+          "mute": true
+        },
+        {
+          "src": "assets/fun/2027-W01/r5d.mp4",
+          "text": "Me, 2 second baad:",
+          "sub": "Tawa in hand. Din ban gaya.",
+          "duration": 3.2,
+          "mute": true
+        }
+      ],
+      "end_card": {
+        "headline": "Kuch parcels ka\n*intezar alag hai.*",
+        "sub": "tawaana.com"
+      },
+      "cover": {
+        "src": "assets/fun/2027-W01/dsc00239.jpg",
+        "kicker": "POV",
+        "headline": "\"Baji, parcel\n*aaya hai.*\""
+      },
+      "caption": "\"Baji, parcel aaya hai\" sunte hi... 🏃‍♀️\n\nSome parcels just hit different. Ours brings a super lightweight iron tawa with PFOA-free granite non-stick.\n\nWhat's the best parcel you got this year? tawaana.com",
+      "hashtags": [
+        "#Tawaana",
+        "#DesiHumour",
+        "#ParcelDay",
+        "#DesiKitchen",
+        "#NonStickTawa"
+      ],
+      "audio": "assets/fun/2027-W01/music-tabla.mp3",
+      "audio_volume": 0.55
+    },
+    {
+      "id": "2027-01-04-kitchen-saaf-hai",
+      "date": "2027-01-04",
+      "time": "13:30",
+      "type": "image",
+      "pillar": "meme",
+      "title": "Ammi: kitchen saaf hai",
+      "slides": [
+        {
+          "src": "assets/fun/2027-W01/dsc00247.jpg",
+          "layout": "cover",
+          "kicker": "Ammi: \"Kitchen saaf hai,",
+          "headline": "kuch mat\n*banana.*\"",
+          "body": "Me: non-stick hai Ammi, 1 minute mein saaf."
+        }
+      ],
+      "alt_text": "Haifa looking back over her shoulder with a sneaky smile in a spotlight against a dark curtain.",
+      "caption": "Ammi: \"Kitchen saaf hai, ab kuch mat banana.\"\nMe at 11 PM: 👀\n\nGood thing PFOA-free granite non-stick wipes clean in a minute. Nobody has to know.\n\nTag your late-night kitchen partner. tawaana.com",
+      "hashtags": [
+        "#Tawaana",
+        "#DesiMoms",
+        "#DesiHumour",
+        "#NonStickTawa",
+        "#EasyClean"
+      ]
+    },
+    {
+      "id": "2027-01-05-explaining-to-ammi",
+      "date": "2027-01-05",
+      "time": "13:30",
+      "type": "reel",
+      "pillar": "meme",
+      "title": "Explaining to Ammi why we need a new tawa",
+      "scenes": [
+        {
+          "src": "assets/fun/2027-W01/r3a.mp4",
+          "text": "Me explaining to Ammi\n*why we need a new tawa*",
+          "duration": 3.8,
+          "mute": true
+        },
+        {
+          "src": "assets/fun/2027-W01/r3b.mp4",
+          "text": "\"No seasoning. No rust.\n*Super light.*\"",
+          "duration": 3.6,
+          "mute": true
+        },
+        {
+          "src": "assets/fun/2027-W01/r3c.mp4",
+          "text": "\"Aur roti\n*chipakti nahi.*\"",
+          "duration": 3.2,
+          "mute": true
+        },
+        {
+          "src": "assets/fun/2027-W01/r3d.mp4",
+          "text": "Ammi: \"Achha...\n*fry pan bhi le lo.*\"",
+          "duration": 3.8,
+          "mute": true
+        }
+      ],
+      "end_card": {
+        "headline": "Ammi approved.\n*Officially.*",
+        "sub": "tawaana.com"
+      },
+      "cover": {
+        "src": "assets/fun/2027-W01/dsc00255.jpg",
+        "kicker": "Ammi vs me",
+        "headline": "Why we need\n*a new tawa*"
+      },
+      "caption": "Me presenting a full PowerPoint to Ammi for one tawa 📊\n\nNo seasoning, no rust, no warping, and a PFOA-free granite non-stick coating that lets roti lift off clean.\n\nAmmi's verdict is at the end. Has your Ammi said yes yet? tawaana.com",
+      "hashtags": [
+        "#Tawaana",
+        "#DesiMoms",
+        "#AmmiVsMe",
+        "#DesiKitchen",
+        "#NonStickTawa",
+        "#FryPan"
+      ],
+      "audio": "assets/fun/2027-W01/music-tabla.mp3",
+      "audio_volume": 0.55
+    },
+    {
+      "id": "2027-01-06-rate-my-roti",
+      "date": "2027-01-06",
+      "time": "13:30",
+      "type": "carousel",
+      "pillar": "meme",
+      "title": "Rate my roti 1 to 10",
+      "slides": [
+        {
+          "src": "assets/fun/2027-W01/roti-cover.jpg",
+          "layout": "cover",
+          "kicker": "Quick quiz",
+          "headline": "Rate my roti,\n*1 se 10.*",
+          "body": "Swipe. Be honest. Ammi is watching."
+        },
+        {
+          "src": "assets/fun/2027-W01/roti-heart.jpg",
+          "layout": "text",
+          "number": "01",
+          "headline": "The *dil wali* roti",
+          "body": "Made with love. Lifted off clean."
+        },
+        {
+          "src": "assets/fun/2027-W01/roti-cloud.jpg",
+          "layout": "text",
+          "number": "02",
+          "headline": "The *baadal* roti",
+          "body": "Shape: abstract. Taste: 10/10."
+        },
+        {
+          "src": "assets/fun/2027-W01/roti-square.jpg",
+          "layout": "text",
+          "number": "03",
+          "headline": "The *square* roti",
+          "body": "Engineering student ne banai thi."
+        },
+        {
+          "src": "assets/fun/2027-W01/roti-gol.jpg",
+          "layout": "text",
+          "number": "04",
+          "headline": "The *Ammi* roti",
+          "body": "Perfect gol. Obviously."
+        },
+        {
+          "src": "assets/fun/2027-W01/roti-gol.jpg",
+          "layout": "closing",
+          "kicker": "The real winner",
+          "headline": "Shape jo bhi ho,\n*chipakti nahi.*",
+          "body": "Comment your scores. tawaana.com"
+        }
+      ],
+      "alt_text": "Four rotis shaped like a heart, a cloud, a square and a perfect circle, each on a Tawaana non-stick tawa on a dark granite counter.",
+      "caption": "Rate my roti, 1 se 10. Be honest 👀\n\n01 Dil wali, 02 Baadal, 03 Square, 04 Ammi special.\n\nWhatever the shape, the Tawaana tawa lets every roti lift off clean.\n\nDrop your scores in the comments. tawaana.com",
+      "hashtags": [
+        "#Tawaana",
+        "#RotiShapes",
+        "#DesiHumour",
+        "#RotiTime",
+        "#NonStickTawa"
+      ]
+    },
+    {
+      "id": "2027-01-07-paratha-flip",
+      "date": "2027-01-07",
+      "time": "13:30",
+      "type": "reel",
+      "pillar": "meme",
+      "title": "Paratha flip challenge, 2027 edition",
+      "scenes": [
+        {
+          "src": "assets/fun/2027-W01/flip1.mp4",
+          "text": "Non-stick test:\n*2027 edition.*",
+          "duration": 4
+        },
+        {
+          "src": "assets/fun/2027-W01/flip2.mp4",
+          "text": "Ek flick...",
+          "duration": 4
+        },
+        {
+          "src": "assets/fun/2027-W01/flip3.mp4",
+          "text": "*Perfect landing.*",
+          "sub": "Zero chipak.",
+          "duration": 4
+        }
+      ],
+      "end_card": {
+        "headline": "Can you flip\n*like this?*",
+        "sub": "tawaana.com"
+      },
+      "cover": {
+        "src": "assets/fun/2027-W01/flip-cover.jpg",
+        "kicker": "Flip challenge",
+        "headline": "Paratha flip,\n*2027 edition*"
+      },
+      "caption": "Paratha flip challenge, 2027 edition 🫓\n\nA light shake and it glides. One flick and it flies. Landing? Perfect, because PFOA-free granite non-stick means nothing sticks.\n\nCan you flip like this? Be honest in the comments. tawaana.com",
+      "hashtags": [
+        "#Tawaana",
+        "#ParathaFlip",
+        "#LachhaParatha",
+        "#NonStickTawa",
+        "#DesiKitchen",
+        "#FoodChallenge"
+      ]
+    },
+    {
+      "id": "2027-01-08-desi-kitchen-starter-pack",
+      "date": "2027-01-08",
+      "time": "13:30",
+      "type": "carousel",
+      "pillar": "meme",
+      "title": "Desi kitchen starter pack",
+      "slides": [
+        {
+          "src": "assets/fun/2027-W01/dsc00251.jpg",
+          "layout": "cover",
+          "kicker": "Desi kitchen",
+          "headline": "The starter pack\n*nobody told you about*",
+          "body": "Swipe for the essentials."
+        },
+        {
+          "src": "assets/fun/2027-W01/dsc00254.jpg",
+          "layout": "text",
+          "number": "01",
+          "headline": "Ek tawa jo\n*chipakta nahi*",
+          "body": "Roti, paratha, cheela. Lifts off clean."
+        },
+        {
+          "src": "assets/fun/2027-W01/dsc00257.jpg",
+          "layout": "text",
+          "number": "02",
+          "headline": "Ek fry pan for\n*every craving*",
+          "body": "Anda, kebab, fries. Deep sloped sides."
+        },
+        {
+          "src": "assets/fun/2027-W01/dsc00258.jpg",
+          "layout": "text",
+          "number": "03",
+          "headline": "Ek Ammi jo\n*approve kare*",
+          "body": "Most important item, honestly."
+        },
+        {
+          "src": "assets/fun/2027-W01/dsc00255.jpg",
+          "layout": "text",
+          "number": "04",
+          "headline": "Aur zero\n*seasoning drama*",
+          "body": "No rust, no warping, PFOA-free coating."
+        },
+        {
+          "src": "assets/fun/2027-W01/dsc00248.jpg",
+          "layout": "closing",
+          "kicker": "Your turn",
+          "headline": "Tag who needs\n*this starter pack.*",
+          "body": "tawaana.com"
+        }
+      ],
+      "alt_text": "Haifa in a warm-lit kitchen holding a Tawaana tawa and fry pan, one in each hand.",
+      "caption": "The desi kitchen starter pack nobody told you about 📦\n\nA tawa that doesn't stick. A fry pan for every craving. An Ammi who approves. Zero seasoning drama.\n\nWhat would you add as number 5? tawaana.com",
+      "hashtags": [
+        "#Tawaana",
+        "#StarterPack",
+        "#DesiKitchen",
+        "#NonStickTawa",
+        "#FryPan",
+        "#DesiHumour"
+      ]
+    },
+    {
+      "id": "2027-01-09-tawa-tour",
+      "date": "2027-01-09",
+      "time": "13:30",
+      "type": "reel",
+      "pillar": "meme",
+      "title": "Showing my tawa to every guest",
+      "scenes": [
+        {
+          "src": "assets/fun/2027-W01/r1a.mp4",
+          "text": "Me showing my new tawa\n*to every guest*",
+          "duration": 3.8,
+          "mute": true
+        },
+        {
+          "src": "assets/fun/2027-W01/r1b.mp4",
+          "text": "\"Haan, chai bhi milegi...\n*pehle ye dekho.*\"",
+          "duration": 3.8,
+          "mute": true
+        },
+        {
+          "src": "assets/fun/2027-W01/r1c.mp4",
+          "text": "*Trophy* jaisa.",
+          "sub": "Super lightweight iron, one hand.",
+          "duration": 3.6,
+          "mute": true
+        }
+      ],
+      "end_card": {
+        "headline": "Guests: 0.\n*Tawa tour: 1.*",
+        "sub": "tawaana.com"
+      },
+      "cover": {
+        "src": "assets/fun/2027-W01/dsc00254.jpg",
+        "kicker": "POV",
+        "headline": "The 20-minute\n*tawa tour*"
+      },
+      "caption": "Guests came for chai. They got a 20-minute tawa tour instead ☕\n\nSuper lightweight iron you can lift with one hand, PFOA-free granite non-stick and a riveted wooden handle that stays comfortable.\n\nTag the friend who shows off every new kitchen thing. tawaana.com",
+      "hashtags": [
+        "#Tawaana",
+        "#DesiHumour",
+        "#GuestsBeLike",
+        "#DesiKitchen",
+        "#NonStickTawa"
+      ],
+      "audio": "assets/fun/2027-W01/music-tabla.mp3",
+      "audio_volume": 0.55
+    },
+    {
+      "id": "2027-01-10-aaj-nahi",
+      "date": "2027-01-10",
+      "time": "13:30",
+      "type": "reel",
+      "pillar": "meme",
+      "title": "Shami kebab vs the fry pan",
+      "scenes": [
+        {
+          "src": "assets/fun/2027-W01/r2a.mp4",
+          "text": "Shami kebab:\n*\"Chipak jaun?\"*",
+          "duration": 3.6
+        },
+        {
+          "src": "assets/fun/2027-W01/r2b.mp4",
+          "text": "Fry pan:\n*\"Aaj nahi.\"*",
+          "duration": 2.8
+        },
+        {
+          "src": "assets/fun/2027-W01/r2c.mp4",
+          "text": "Pakoray: \"Hum bhi\n*try karein?\"*",
+          "duration": 3.6
+        },
+        {
+          "src": "assets/fun/2027-W01/r2d.mp4",
+          "text": "Fry pan:\n*\"Line mein lago.\"*",
+          "duration": 3.4
+        }
+      ],
+      "end_card": {
+        "headline": "Nothing sticks.\n*Not even attitude.*",
+        "sub": "tawaana.com"
+      },
+      "cover": {
+        "src": "assets/fun/2027-W01/dsc00257.jpg",
+        "kicker": "Fry pan said",
+        "headline": "Aaj nahi."
+      },
+      "caption": "Shami kebab tried to stick. The fry pan said: aaj nahi 😤\n\nDeep sloped sides, even heat and PFOA-free granite non-stick, so shami, pakoray and fries come out clean.\n\nWhat should we fry next? Comment below. tawaana.com",
+      "hashtags": [
+        "#Tawaana",
+        "#FryPan",
+        "#ShamiKebab",
+        "#Pakoray",
+        "#DesiHumour",
+        "#NonStickPan"
+      ],
+      "audio": "assets/fun/2027-W01/music-tabla.mp3",
+      "audio_volume": 0.35
+    }
+  ],
+  "stories": []
+}
