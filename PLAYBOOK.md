@@ -71,6 +71,17 @@ Midday stories can carry a quick meme or poll-style line ("Team gol roti ya team
 - **8 PM, evening story** (`"slot": "evening"`, `"layout": "post"`, `"from_post": "<post id>"`): repurposes that day's feed post. Reels become an 8-second clip with "New reel" pills; carousels and statics become a card of slide 1 with "Swipe through it on our profile". Optional `headline` overrides the post title.
 - Stories are plain images or clips. The Graph API can't add link, poll or music stickers, so the call to action is the handle (`@tawaanapk`) or tawaana.com in the frame.
 
+## Growth mode: second daily "fun" post (since 31 Dec 2026)
+Jibran (31 Dec 2026): "one job: make my socials grow asap with diverse and interesting content", using memes and fun content on all channels, mixing Higgsfield with the original shoot, in every format (statics, videos, carousels).
+- **Two feed posts a day.** The evening post (about 19:30–19:45) keeps the weekday mix above. A second **fun post at 13:30 PKT** is added every day, in its own brief `briefs/<YYYY>-W<ww>-fun.json` (week id `<YYYY>-W<ww>-fun`, `"time": "13:30"`, pillar `meme`). It is built from a branch that is NOT `week/**` (e.g. `fun/<YYYY>-W<ww>`), or with the build workflow's `brief` input.
+- **Fun slot mix per 10 days:** about 5–6 Reels, 2 statics, 2 carousels. At least 4 of the Reels are re-cuts of the REAL Haifa shoot with meme text (POV, "Ammi vs me", "Me showing my tawa to every guest", courier/parcel, rishta aunty, late-night kitchen), and 1–2 are Higgsfield AI Reels built on the real product (challenge or ASMR style, hands only).
+- **Raw shoot clips** (Mac ~/Downloads/"tawana - Haifa shoot"/video 1-6/raw data, 4K, shot vertical and stored rotated): cut with `ffmpeg -vf transpose=2,scale=1080:1920,fps=25`, 3–4 s per scene, 2–4 scenes per Reel. Store under `assets/fun/<week>/`. Stills (video 7, DSC*) need EXIF rotation.
+- **Never use clips C3096–C3106 (boxes printed with another brand's name)**, or any frame showing packaging that is not Tawaana's.
+- **Sound:** raw shoot audio has crew noise, so meme Reels mute the clip (`"mute": true`) and use the original Higgsfield music bed `assets/fun/2027-W01/music-tabla.mp3` (`"audio"`, `"audio_volume"` 0.35–0.55). Frying/sizzle clips keep their own sound under the music. Never use copyrighted or trending audio files.
+- **Fun formats that work:** POV lines, Ammi vs me, rishta aunty, courier "baji parcel", rate-my-roti (Higgsfield food shapes on the real tawa), starter pack carousels on real stills, flip/no-stick challenges, "Tag the friend who…". The joke always lands on the product, in Roman Urdu plus easy English, and ends with a question or tag ask to drive comments and shares.
+- All the hard rules still apply: no prices or sales, no "Jahez", no "cast iron"/"heavy", no AI faces, Haifa's real face is fine, never alter it, never let a model draw the pan in stills.
+- TikTok (Buffer) and YouTube Shorts (PostZen) pick up every Reel in the queue, fun Reels included.
+
 ## Visual rules: real product, AI scene (since Dec 2026)
 
 Jibran's direction (8 Dec 2026): fully AI posts looked "way too much AI". Every product in every frame is now a cut-out of the REAL product photo, never generated. AI only makes the background and the food.
