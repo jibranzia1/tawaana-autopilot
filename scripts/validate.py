@@ -15,9 +15,11 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 BRAND = json.loads((ROOT / "config" / "brand.json").read_text())
-BANNED = [  # keep organic content non-salesy, per brand rules
-    r"\bsale\b", r"\bdiscount\b", r"\b\d+\s?% off\b", r"\bcoupon\b", r"\bpromo code\b", r"\blimited time\b",
-    r"\bRs\.?\s?\d", r"\bPKR\b", r"\bcast iron\b",
+BANNED = [  # no prices or sales on feed/Reels/TikTok/YouTube (stories exempt), per brand rules
+    r"\bsales?\b", r"\bdiscounts?\b", r"\d+\s?%\s?off\b", r"\b% ?off\b", r"\bcoupons?\b", r"\bpromo\b", r"\bpromo code\b",
+    r"\bdiscount code\b", r"\buse code\b", r"\blimited time\b", r"\bprices?\b", r"\bpriced\b", r"\bdeals?\b", r"\boffers?\b",
+    r"\bfree (delivery|shipping)\b", r"\bsave (up to )?rs\b", r"\bRs\.?\s?\d", r"\bPKR\b", r"\bcast iron\b",
+    r"\b(white|black) friday\b", r"\b11\.11\b", r"\b12\.12\b", r"\bclearance\b",
 ]
 
 
@@ -40,9 +42,14 @@ def check_post(p: dict, errs: list[str], warns: list[str]):
         errs.append(f"{pid}: caption {len(cap)} chars (IG max 2200)")
     if cap.count("#") > 30:
         errs.append(f"{pid}: more than 30 hashtags")
+    # Rule (31 Dec 2026): no prices, sales or discounts on social feed posts, Reels, TikTok or YouTube.
+    # Stories may carry them, so check_story does not run this.
+    sales_blob = json.dumps({k: p.get(k) for k in ("title", "caption", "alt_text", "slides", "scenes", "cover", "end_card", "headline", "body", "kicker")}, ensure_ascii=False)
+    _pub = json.loads((ROOT / "log" / "published.json").read_text()) if (ROOT / "log" / "published.json").exists() else {}
     for pat in BANNED:
-        if re.search(pat, cap, re.I):
-            warns.append(f"{pid}: caption matches banned pattern {pat!r} (organic posts stay non-salesy)")
+        m = re.search(pat, sales_blob, re.I)
+        if m and pid not in _pub:
+            errs.append(f"{pid}: price/sale wording {m.group(0)!r} (allowed in stories only)")
     hard = re.compile(r"jah[ae]i?z|dowry|\bbari\b|dulhan set|bridal set|rukhsati", re.I)
     blob = json.dumps({k: p.get(k) for k in ("id", "title", "caption", "alt_text", "slides", "scenes", "cover", "end_card", "headline", "body", "kicker")}, ensure_ascii=False)
     published = json.loads((ROOT / "log" / "published.json").read_text()) if (ROOT / "log" / "published.json").exists() else {}

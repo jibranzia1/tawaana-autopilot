@@ -19,8 +19,8 @@ The rules every weekly batch follows. The weekly generator reads this file first
 
 ## What posts are for
 
-Organic only: features and reasons to buy. No prices, discounts, codes, "sale", "limited time" or urgency.
-Soft call to action only: "tawaana.com" or "link in bio". Validation warns on salesy words.
+Organic only: features and reasons to buy. **Hard rule (31 Dec 2026): never promote prices, sales, discounts, codes, offers, free delivery or urgency on feed posts, carousels, Reels, TikTok or YouTube.** Stories are the only exception and may mention a price or offer.
+Soft call to action only: "tawaana.com" or "link in bio". The build now fails any non-story post with price or sale wording (caption or on-image text).
 
 ## Voice
 
@@ -60,7 +60,7 @@ Verify each date by web search before using it (moon-sighted dates move). Post o
 - National: Quaid Day (25 Dec), Pakistan Day (23 Mar), Independence Day (14 Aug), Iqbal Day (9 Nov), Kashmir Solidarity Day (5 Feb, respectful greeting only), Defence Day (6 Sep, respectful greeting only). Never show the Quaid's or Iqbal's face, and never make a joke on national or solemn days. Green and white props, jasmine (national flower) or a small crescent-star motif are fine.
 - Religious: Ramadan (sehri and iftar recipes on the tawa and fry pan), Chaand Raat, Eid ul Fitr, Eid ul Adha (BBQ, tikka and kaleji on the hot plate), Christmas greeting to Pakistani Christians (25 Dec, alongside Quaid Day), Diwali and Holi greetings are fine. Greeting tone only: no religious rulings, verses or jokes.
 - Cricket and culture: PSL, Pakistan matches and Pak vs India (friendly "match wala snack" posts, no trash talk), wedding/shaadi season (Shaadi Gift Set), Basant, first winter cold, monsoon (pakoray), Mother's/Father's Day, World Food Day.
-- Sale days: White Friday, 11.11, 12.12, Black Friday. **Organic posts still carry no prices, codes or "sale" words.** Use "gift a kitchen upgrade", "the set everyone's asking for", "link in bio". Paid ads handle offers.
+- Sale days: White Friday, 11.11, 12.12, Black Friday. **Feed posts, Reels, TikTok and YouTube still carry no prices, codes or "sale" words; a story may announce the offer.** Use "gift a kitchen upgrade", "the set everyone's asking for", "link in bio". Paid ads handle offers.
 
 ### Stories
 Midday stories can carry a quick meme or poll-style line ("Team gol roti ya team map roti?") once or twice a week; evening stories still repeat the day's feed post.
