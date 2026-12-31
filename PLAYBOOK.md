@@ -47,7 +47,7 @@ Rotate products across weeks so each gets at least one hero moment a fortnight.
 
 Jibran (20 Dec 2026): mix product marketing with Pakistani viral/meme moments and events like Quaid Day. Every week of 7 feed posts is about **50% product (3–4), 30% trend/meme (2), 20% event/day (1–2)**. When there is no event that week, the slot goes to product. Keep the weekday formats above; any format can carry any pillar.
 
-**Every post still sells the product.** A meme or event post is only allowed when the tawa, fry pan or hot plate is the hero of the visual and the joke or greeting lands back on it. All visual rules still apply (real product cut-outs, no karahi/wok/handi/pot/lid, no faces).
+**Every post still sells the product.** A meme or event post is only allowed when the tawa, fry pan or hot plate is the hero of the visual and the joke or greeting lands back on it. All visual rules still apply (real product cut-outs, no karahi/wok/handi/pot/lid, no AI faces; real-shoot footage of our model is allowed, see below).
 
 ### Trend and meme posts (pillar `meme`), family-safe desi humour
 - Each batch, web search what is trending in Pakistan right now (Instagram/TikTok Pakistan trends, viral phrases, cricket moments, weather, wedding season, load-shedding, gas pressure, exams, Ammi/rishta jokes). Pick only safe, broadly relatable ones.
@@ -161,3 +161,12 @@ Jibran (20 Dec 2026): every new post must look premium and elite, not AI. Treat 
 
 ## Banned wedding wording (since 29 Dec 2026)
 Never write the word for dowry (J-a-h-e-z, also "jahaiz") anywhere: captions, slide text, hashtags, alt text, Reel text, stories, blogs, file names or post ids. Also avoid Dowry, Bari, Dulhan/Bridal Set and Rukhsati Set. The 3-piece set is the **Shaadi Gift Set**; say "wedding cookware" or "a shaadi gift" instead.
+
+## Real shoot with our model (since 31 Dec 2026)
+Jibran: use the new real shoot "with different variation", AI + content made from the real content.
+- **Source:** ~/Downloads/"tawana - Haifa shoot" on Jibran's Mac (raw 4K clips, VO takes, stills in video 7: DSC00238-00259). Finished edits: ~/Downloads/"Tawaana Haifa Videos"/final (6 Reels, approved 29 Dec) and final_magic (6 Reels M1-M6).
+- **Faces:** Haifa's face is allowed (and wanted) in REAL footage and real stills. Never alter her face or body. AI-made people and faces stay banned.
+- **Offers in the edits:** Reels 02 (Tawa No Maintenance, "free COD, order yours today") and 03 (Finally Found, "deals for two", "10% off") are STORIES ONLY. Feed/Reels/TikTok/YouTube use only the clean edits: 01, 04, 05, 06, M1-M6.
+- **Mix going forward:** at least half of each week's Reels come from the real shoot (re-cuts, new hooks, b-roll + real stills), the rest AI Reels built on real product photos. Real stills (DSC*) can be used as slide backgrounds with text overlay.
+- **Not Tawaana:** "model house raw data" zips and C2697-007.MP4 in Downloads are another brand's shoot. Never use them.
+- 2027-W02 (11-24 Jan) is the first batch from this shoot: 10 Reels + 4 still posts; 02 and 03 run as midday stories on 14 and 21 Jan.
