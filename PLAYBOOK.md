@@ -4,7 +4,7 @@ The rules every weekly batch follows. The weekly generator reads this file first
 
 ## Brand facts (only claim what is here)
 
-- Product: super lightweight iron body with PFOA-free granite non-stick coating, wooden handle with hanging loop.
+- Product: super lightweight iron body with food-grade, PFOA-free granite non-stick coating, wooden handle with hanging loop.
 - Range: Tawa (12", 13", 14"), Fry Pan (20–30cm), Hot Plate (12", 13", 14"). Sets: Starter Set (tawa + fry pan) and Shaadi Gift Set (tawa + fry pan + hot plate).
 - **Tawaana does NOT sell a karahi, wok, handi, pot or any glass lid.** Never show, name or imply one, not even in the background or as a gift. Only these three pieces exist:
   - Tawa: flat, almost no rim.
