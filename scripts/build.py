@@ -251,6 +251,15 @@ def build_story(page, story: dict, built: dict, briefs: dict, week: str, logo: P
         shot(page, render.story_post(st, ROOT / post["files"][0], logo), png, W, H)
         to_jpeg(png, outdir / f"{sid}.jpg")
         return f"{sid}.jpg", "image"
+    if layout == "video":  # a finished 9:16 video used as-is (e.g. real-shoot Reels with offers: stories only)
+        src = fetch(story["src"])
+        dur = min(probe_duration(src), float(story.get("duration", 59.5)), 59.5)
+        run(["ffmpeg", "-y", "-t", str(dur), "-i", str(src),
+             "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},format=yuv420p",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+             "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart",
+             str(outdir / f"{sid}.mp4")])
+        return f"{sid}.mp4", "video"
     raise ValueError(f"unknown story layout {layout}")
 
 
